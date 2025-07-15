@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body {
+    height: 100%;
+    font-family: sans-serif;
+    background: linear-gradient(to right, rgba(110, 69, 139, 0.203) );
+}
+
+.container {
+    height: 100%;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 3rem;
+}
+
+.headline-class {
+    text-align: center;
+    font-size: 3rem;
+}
+
+.expense-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 200px;
+}
+
+.form-class {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 1rem;
+    width: 90%;
+}
+
+
+.form-class input, button {
+    width: 90%; 
+    max-width: 250px;   
+    font-size: 1.5rem;  
+    padding: 1rem;  
+    background-color: rgb(163, 60, 60);
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.form-class button {
+    cursor: pointer;
+    transition: 1s ease;
+}
+
+.form-class button:hover {
+    background-color: rgba(139, 25, 25, 0.992);
+}
+
+
+.expense-amount-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+
+.js-expenses-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 1rem;
+    width: 90%;
+}
+
+
+.js-name-paragraph {
+    background-color: rgb(163, 60, 60);
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    padding: 1rem;
+    font-weight: bold;
+    text-align: center;
+    width: 90%;
+    max-width: 250px;  
+}
+
+.js-amount-paragraph {
+    background-color: rgb(163, 60, 60);
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    padding: 1rem;
+    font-weight: bold;
+    text-align: center;
+    width: 90%;
+    max-width: 250px;  
+}
+
+.js-delete-button {
+    background-color: red;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    padding: 1rem;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+    width: 90%;
+    max-width: 250px;
+}
+
+
+
+@media (max-width: 768px) {
+    .container {
+        padding-top: 1rem;
+    }
+
+    .headline-class {
+        font-size: 1.5rem;
+    }
+
+    .form-class {
+        flex-direction: column;
+    }
+
+    .js-expenses-container {
+        flex-direction: column; 
+        margin-top: 0.7rem;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
