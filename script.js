@@ -9,12 +9,23 @@ form.addEventListener("submit", (e) => {
     const expenseName = nameInput.value.trim();
     const expenseAmount = amountInput.value.trim();
 
+    const expenseObj = [{
+        name: expenseName,
+        amount: expenseAmount
+    }];
+
+    localStorage.setItem("expenses", JSON.stringify(expenseObj));
+
     if (expenseName === ""  || expenseAmount === "") {
         return;
     } else if (isNaN (expenseAmount) || Number (expenseAmount) <= 0) {
         alert ("Please enter a valid number");
         return;
     }
+
+    const dataExpenses = JSON.parse(localStorage.getItem("expenses"));
+    console.log(dataExpenses);
+    dataExpenses.forEach(function(dataExpense) {
 
     const newDiv = document.createElement("div");
     newDiv.classList.add("js-expenses-container");
@@ -38,5 +49,9 @@ form.addEventListener("submit", (e) => {
     });
 
     expensesContainer.append(newDiv);
-    form.reset();
+    form.reset(); 
+    });
 });
+
+
+
